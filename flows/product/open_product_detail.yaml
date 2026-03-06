@@ -1,0 +1,21 @@
+appId: com.pozitron.hepsiburada
+name: Open Product Detail
+
+---
+# Ürün listesinden herhangi bir ürünü aç
+# İlk görünen Adidas ürününü seçmeye çalış
+
+- extendedWaitUntil:
+    visible:
+      containsText: "Adidas"
+    timeout: 10000
+    optional: true
+
+- tapOn:
+    containsText: "Adidas"
+
+- waitForAnimationToEnd
+
+- assertVisible:
+    containsText: "Sepete Ekle"
+    optional: true

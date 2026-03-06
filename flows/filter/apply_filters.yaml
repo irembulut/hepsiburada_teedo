@@ -1,0 +1,87 @@
+appId: com.pozitron.hepsiburada
+name: Apply Filters
+
+---
+# Filtre ekranına git
+- tapOn:
+    text: "Filtrele"
+
+- waitForAnimationToEnd
+
+# ========== CİNSİYET ==========
+- scrollUntilVisible:
+    element:
+      text: "Cinsiyet"
+    direction: DOWN
+    timeout: 10000
+
+- tapOn:
+    text: "Cinsiyet"
+
+- tapOn:
+    text: ${GENDER}
+
+# ========== RENK ==========
+- scrollUntilVisible:
+    element:
+      text: "Renk"
+    direction: DOWN
+    timeout: 10000
+
+- tapOn:
+    text: "Renk"
+
+- tapOn:
+    text: ${COLOR}
+
+# ========== NUMARA ==========
+- scrollUntilVisible:
+    element:
+      text: "Numara"
+    direction: DOWN
+    timeout: 10000
+
+- tapOn:
+    text: "Numara"
+
+- tapOn:
+    text: ${SIZE}
+
+# ========== FİYAT ==========
+- scrollUntilVisible:
+    element:
+      text: "Fiyat"
+    direction: DOWN
+    timeout: 10000
+
+- tapOn:
+    text: "Fiyat"
+
+- tapOn:
+    id: "minPriceInput"
+    optional: true
+
+- eraseText
+- inputText: ${MIN_PRICE}
+
+- tapOn:
+    id: "maxPriceInput"
+    optional: true
+
+- eraseText
+- inputText: ${MAX_PRICE}
+
+# Filtreyi uygula
+- tapOn:
+    text: "Uygula"
+    optional: true
+
+- tapOn:
+    text: "Sonuçları Gör"
+    optional: true
+
+- tapOn:
+    containsText: "ürün göster"
+    optional: true
+
+- waitForAnimationToEnd

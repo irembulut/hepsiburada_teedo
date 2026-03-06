@@ -1,0 +1,24 @@
+appId: com.pozitron.hepsiburada
+name: Add Product To Cart
+
+---
+- scrollUntilVisible:
+    element:
+      containsText: "Sepete Ekle"
+    direction: DOWN
+    timeout: 10000
+
+- tapOn:
+    containsText: "Sepete Ekle"
+
+- waitForAnimationToEnd
+
+- tapOn:
+    text: "42"
+    optional: true
+
+- tapOn:
+    containsText: "Sepete Ekle"
+    optional: true
+
+- waitForAnimationToEnd

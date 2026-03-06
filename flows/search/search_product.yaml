@@ -1,0 +1,30 @@
+appId: com.pozitron.hepsiburada
+name: Search Product
+
+---
+- tapOn:
+    text: "Ara"
+    optional: true
+
+- tapOn:
+    containsText: "ürün, kategori"
+    optional: true
+
+
+- tapOn:
+    id: "searchBox"
+    optional: true
+
+- waitForAnimationToEnd
+
+- inputText: ${SEARCH_TERM}
+
+- pressKey: Enter
+
+- waitForAnimationToEnd
+
+- extendedWaitUntil:
+    visible:
+      containsText: "Adidas"
+    timeout: 10000
+    optional: true

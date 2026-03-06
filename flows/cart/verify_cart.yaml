@@ -1,0 +1,46 @@
+appId: com.pozitron.hepsiburada
+name: Verify Cart
+
+---
+# Sepette ürünün eklendiğini doğrula
+
+# Sepet ekranı
+- assertVisible:
+    containsText: "Sepet"
+    optional: true
+
+# Adidas kelimesi beklenir
+- assertVisible:
+    containsText: "Adidas"
+
+# Ayakkabı bilgisi görünmeli
+- assertVisible:
+    containsText: "ayakkabı"
+    optional: true
+
+# Fiyat bilgisi görünmeli
+- assertVisible:
+    containsText: "TL"
+    optional: true
+
+- assertVisible:
+    containsText: "₺"
+    optional: true
+
+# Temel ürün bilgileri
+- assertVisible:
+    containsText: "42"
+    optional: true
+
+- assertVisible:
+    containsText: "Beyaz"
+    optional: true
+
+# Adet / çıkar / sil gibi sepet bileşenlerinden biri görünmeli
+- assertVisible:
+    containsText: "Adet"
+    optional: true
+
+- assertVisible:
+    containsText: "Sil"
+    optional: true

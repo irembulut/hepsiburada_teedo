@@ -1,0 +1,41 @@
+appId: com.pozitron.hepsiburada
+name: Hepsiburada - Guest Add To Cart Flow
+
+# Ana senaryo dosyası
+
+---
+- runFlow:
+    file: ../../config/env.yaml
+
+- runFlow:
+    file: ../common/launch_app.yaml
+
+- runFlow:
+    file: ../common/dismiss_startup_popups.yaml
+
+- runFlow:
+    file: ../search/search_product.yaml
+
+- runFlow:
+    file: ../search/verify_search_results.yaml
+
+- runFlow:
+    file: ../filter/apply_filters.yaml
+
+- runFlow:
+    file: ../filter/verify_filters.yaml
+
+- runFlow:
+    file: ../product/open_product_detail.yaml
+
+- runFlow:
+    file: ../product/add_to_cart.yaml
+
+- runFlow:
+    file: ../common/handle_guest_continue.yaml
+
+- runFlow:
+    file: ../cart/open_cart.yaml
+
+- runFlow:
+    file: ../cart/verify_cart.yaml

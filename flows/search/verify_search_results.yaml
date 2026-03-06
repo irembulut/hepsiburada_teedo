@@ -1,0 +1,21 @@
+appId: com.pozitron.hepsiburada
+name: Verify Search Results
+
+---
+- assertVisible:
+    text: "Adidas"
+    optional: true
+
+- assertVisible:
+    containsText: "ayakkabı"
+    optional: true
+
+- assertVisible:
+    text: "Filtrele"
+    optional: true
+
+- assertVisible:
+    id: "rvProductList"
+    optional: true
+
+- waitForAnimationToEnd

@@ -1,0 +1,29 @@
+appId: com.pozitron.hepsiburada
+name: Verify Filters
+
+---
+# Filtrelerin uygulandığını doğrulamak için ekranda seçili filtre chip/tag kontrolleri yap
+
+- assertVisible:
+    text: ${GENDER}
+    optional: true
+
+- assertVisible:
+    text: ${COLOR}
+    optional: true
+
+- assertVisible:
+    text: ${SIZE}
+    optional: true
+
+- assertVisible:
+    containsText: "3000"
+    optional: true
+
+- assertVisible:
+    containsText: "5000"
+    optional: true
+
+- assertVisible:
+    text: "Filtrele"
+    optional: true

@@ -1,0 +1,58 @@
+appId: com.pozitron.hepsiburada
+name: Dismiss Startup Popups
+
+---
+# Konum / bildirim / kampanya gibi popup'lar
+- tapOn:
+    text: "Daha sonra"
+    optional: true
+
+- tapOn:
+    text: "Sonra"
+    optional: true
+
+- tapOn:
+    text: "Kapat"
+    optional: true
+
+- tapOn:
+    text: "Vazgeç"
+    optional: true
+
+- tapOn:
+    text: "İzin verme"
+    optional: true
+
+- tapOn:
+    text: "Şimdi değil"
+    optional: true
+
+- tapOn:
+    text: "Anladım"
+    optional: true
+
+- tapOn:
+    text: "Tamam"
+    optional: true
+
+# Eğer karşılama / onboarding ekranı varsa geçmeye çalış
+- tapOn:
+    text: "Devam Et"
+    optional: true
+
+- tapOn:
+    text: "Alışverişe Başla"
+    optional: true
+
+# Bazı ekranlarda X ikonu olabilir
+# Not: id sabit değilse bu satır çalışmayabilir
+- tapOn:
+    id: "ivClose"
+    optional: true
+
+# Alternatif locator örneği:
+# - tapOn:
+#     text: ".*Kampanya.*"
+#     optional: true
+
+- waitForAnimationToEnd

@@ -1,0 +1,33 @@
+appId: com.pozitron.hepsiburada
+name: Handle Guest Continue
+
+---
+# Sepete ekledikten sonra login ekranı açılırsa guest devam et.
+
+- extendedWaitUntil:
+    visible:
+      text: "Giriş yap"
+    timeout: 5000
+    optional: true
+
+- tapOn:
+    text: "Login olmadan devam et"
+    optional: true
+
+- tapOn:
+    text: "Üye olmadan devam et"
+    optional: true
+
+- tapOn:
+    text: "Misafir olarak devam et"
+    optional: true
+
+- tapOn:
+    text: "Devam Et"
+    optional: true
+
+- tapOn:
+    containsText: "devam et"
+    optional: true
+
+- waitForAnimationToEnd

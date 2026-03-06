@@ -1,0 +1,21 @@
+appId: com.pozitron.hepsiburada
+name: Open Cart
+
+---
+- tapOn:
+    text: "Sepete Git"
+    optional: true
+
+- tapOn:
+    text: "Sepetim"
+    optional: true
+
+- tapOn:
+    id: "cartButton"
+    optional: true
+
+- tapOn:
+    containsText: "Sepet"
+    optional: true
+
+- waitForAnimationToEnd

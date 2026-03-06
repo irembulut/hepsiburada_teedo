@@ -1,0 +1,22 @@
+appId: com.pozitron.hepsiburada
+name: Launch Hepsiburada App
+
+---
+# Uygulamayı temiz şekilde aç
+- launchApp:
+    clearState: false
+
+# Ana sayfanın yüklenmesini bekle
+- waitForAnimationToEnd
+
+- extendedWaitUntil:
+    visible:
+      text: "Hepsiburada"
+    timeout: 10000
+    optional: true
+
+- extendedWaitUntil:
+    visible:
+      text: "Ara"
+    timeout: 5000
+    optional: true
